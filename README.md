@@ -137,3 +137,7 @@ If either secret is absent or invalid, the deployment workflow stops before depl
 Before launch, the owner should verify every dish name, price, Half/Full size, vegetarian classification, category, image, contact detail and opening hour. Then test the site on an actual phone, including language toggle, search, dietary filters, selection quantities/totals, WhatsApp enquiry, refresh/offline revisit, and narrow-screen layout.
 
 The WhatsApp feature prepares an enquiry for the customer to review and send. It is not an automated order-confirmation or payment system.
+
+## Project and interview walkthrough
+
+For a simple explanation of the QR-to-menu customer journey, source-data design, PWA behavior, deployment checks and interview questions, see [docs/INTERVIEW_GUIDE.md](docs/INTERVIEW_GUIDE.md).
